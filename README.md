@@ -27,55 +27,55 @@ Talend Open Studio, Data Type Conversion, BigDecimal Operations, Null Handling, 
 <h2>Documentation:</h2>
 
 <p align="center">
-Widening & Narrowing Conversions - Job Designer Workflow  <br/>
+1.1 Widening & Narrowing Conversions - Job Designer Workflow  <br/>
 <img src="https://github.com/user-attachments/assets/6531acbd-a1cd-4a6d-85a0-cd23cbba7cde" height="80%" width="80%" alt="Schema Handling"/>
 <br />
 <br />
-Wrapper Methods - tMap Mapping Configuration  <br/>
+1.2 Wrapper Methods - tMap Mapping Configuration  <br/>
 <img src="https://github.com/user-attachments/assets/9d4122d4-1dfd-4b89-b502-530d02a9c6b9" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Instance Methods - tMap Mapping Configuration  <br/>
+1.3 Instance Methods - tMap Mapping Configuration  <br/>
 <img src="https://github.com/user-attachments/assets/a49cb30c-945e-44f6-aa7d-018dc73f6dff" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Null Handling - Job Designer Workflow  <br/>
+2.1 Null Handling - Job Designer Workflow  <br/>
 <img src="https://github.com/user-attachments/assets/55151dd7-e1ef-4664-84f0-091c392dde30" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Null Handling - tJavaRow Component  <br/>
+2.2 Null Handling - tJavaRow Component  <br/>
 <img src="https://github.com/user-attachments/assets/4e708e0a-38d6-46a8-95a3-8f1bce3f1eac" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Null Handling - tMap Component  <br/>
+2.3 Null Handling - tMap Component  <br/>
 <img src="https://github.com/user-attachments/assets/adae5254-ad90-4e95-87d1-a8e41736a63c" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-String Handling Routines - tMap Mapping Configuration  <br/>
+3.1 String Handling Routines - tMap Mapping Configuration  <br/>
 <img src="https://github.com/user-attachments/assets/4d8285ee-350e-4009-a495-82ed54f042c2" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-TalendDate Routines - tMap Mapping Configuration  <br/>
+3.2 TalendDate Routines - tMap Mapping Configuration  <br/>
 <img src="https://github.com/user-attachments/assets/03ba199e-c1d9-4c39-9c93-1c2ddd9b5c0e" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Mathematical Routines - tMap Mapping Configuration  <br/>
+3.3 Mathematical Routines - tMap Mapping Configuration  <br/>
 <img src="https://github.com/user-attachments/assets/080e5b56-6a4e-409c-92c2-c2cb641c2526" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Currency Handling - Job Designer Workflow  <br/>
+4.1 Currency Handling - Job Designer Workflow  <br/>
 <img src="https://github.com/user-attachments/assets/d0986424-8029-4d5a-9703-fec34b76640a" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Currency Handling - tMap Mapping (A) <br/>
+4.2 Currency Handling - tMap Mapping (A) <br/>
 <img src="https://github.com/user-attachments/assets/a253707f-649d-4fbd-b425-2b779a30ccbb" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Currency Handling - tMap Mapping (B)  <br/>
+4.3 Currency Handling - tMap Mapping (B)  <br/>
 <img src="https://github.com/user-attachments/assets/dd3b4546-86fc-4b63-a498-ad1fb92ce640" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Custom Routines – Routine Script  <br/>
+5.1 Custom Routines – Routine Script  <br/>
 <img src="https://github.com/user-attachments/assets/cde1552f-1618-4ad4-8001-be440b8b0293" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
